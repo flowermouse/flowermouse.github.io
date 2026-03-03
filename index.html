@@ -1,175 +1,204 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>我的个人主页</title>
-    <style>
-        /* 基础样式定义 */
-        :root {
-            --primary-color: #2563eb;
-            --text-color: #1f2937;
-            --bg-color: #f9fafb;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hao-Cong Wu | Academic Homepage</title>
 
-        body {
-            font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
-            line-height: 1.6;
-            color: var(--text-color);
-            background-color: var(--bg-color);
-            margin: 0;
-            padding: 0;
-        }
+<style>
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 Roboto, Helvetica, Arial, sans-serif;
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+    line-height: 1.6;
+    color: #222;
+    background: #ffffff;
+}
 
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
+h1, h2 {
+    border-bottom: 1px solid #eaeaea;
+    padding-bottom: 6px;
+}
 
-        /* 顶部个人信息 */
-        header {
-            text-align: center;
-            margin-bottom: 50px;
-        }
+a {
+    color: #0366d6;
+    text-decoration: none;
+}
 
-        .profile-pic {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%;
-            background-color: #ddd;
-            margin-bottom: 20px;
-            /* 如果你有头像，把下面一行换成你的图片链接 */
-            /* content: url('https://via.placeholder.com/120'); */
-            display: inline-block;
-            border: 4px solid white;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-        }
+a:hover {
+    text-decoration: underline;
+}
 
-        h1 { margin: 10px 0; color: #111827; }
-        .tagline { color: #6b7280; font-size: 1.1em; }
+.header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
 
-        /* 区块样式 */
-        section {
-            background: white;
-            padding: 30px;
-            border-radius: 12px;
-            margin-bottom: 20px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-        }
+.profile-img {
+    width: 140px;
+    border-radius: 8px;
+}
 
-        h2 {
-            border-left: 4px solid var(--primary-color);
-            padding-left: 15px;
-            margin-top: 0;
-            font-size: 1.4em;
-        }
+.name {
+    font-size: 32px;
+    font-weight: 600;
+}
 
-        /* 技能标签 */
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
+.subtitle {
+    color: #555;
+}
 
-        .skill-tag {
-            background: #eff6ff;
-            color: var(--primary-color);
-            padding: 5px 15px;
-            border-radius: 20px;
-            font-size: 0.9em;
-            font-weight: 500;
-        }
+.section {
+    margin-top: 40px;
+}
 
-        /* 项目列表 */
-        .project-item {
-            margin-bottom: 15px;
-        }
+.pub {
+    margin-bottom: 14px;
+}
 
-        .project-item a {
-            color: var(--primary-color);
-            text-decoration: none;
-            font-weight: bold;
-        }
+.pub-title {
+    font-weight: 600;
+}
 
-        /* 联系方式 */
-        .social-links {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            margin-top: 40px;
-        }
+.news-item {
+    margin-bottom: 6px;
+}
 
-        .social-links a {
-            color: #4b5563;
-            text-decoration: none;
-            transition: color 0.3s;
-        }
+.footer {
+    margin-top: 60px;
+    font-size: 14px;
+    color: #777;
+}
+</style>
 
-        .social-links a:hover {
-            color: var(--primary-color);
-        }
-
-        /* 响应式调整 */
-        @media (max-width: 600px) {
-            .container { padding: 20px; }
-            section { padding: 20px; }
-        }
-    </style>
 </head>
+
 <body>
 
-<div class="container">
-    <header>
-        <!-- 头像占位符 -->
-        <div class="profile-pic"></div>
-        <h1>你的名字</h1>
-        <p class="tagline">探索者 / 开发者 / 终身学习者</p>
-    </header>
+<!-- ================= HEADER ================= -->
 
-    <section id="about">
-        <h2>关于我</h2>
-        <p>你好！我是一名热爱技术的开发者。我喜欢通过代码解决问题，并热衷于探索新技术。目前我专注于构建稳定、优美的 Web 应用。</p>
-    </section>
+<div class="header">
+    <img src="profile.jpg" class="profile-img" alt="profile photo">
 
-    <section id="skills">
-        <h2>专业技能</h2>
-        <div class="skills">
-            <span class="skill-tag">HTML/CSS</span>
-            <span class="skill-tag">JavaScript</span>
-            <span class="skill-tag">Python</span>
-            <span class="skill-tag">Git</span>
-            <span class="skill-tag">GitHub Pages</span>
-            <span class="skill-tag">UI设计</span>
-        </div>
-    </section>
+<div>
+    <div class="name">Hao-Cong Wu</div>
+    <div class="subtitle">
+        Undergraduate Student in Artificial Intelligence<br>
+        Nanjing University
+    </div>
 
-    <section id="projects">
-        <h2>项目展示</h2>
-        <div class="project-item">
-            <h3>🚀 项目名称 A</h3>
-            <p>这是一个基于某技术开发的开源工具，解决了某某痛点，获得了 100+ Star。</p>
-            <a href="#">查看详情 →</a>
-        </div>
-        <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
-        <div class="project-item">
-            <h3>🎨 个人作品集 B</h3>
-            <p>使用 HTML5 和 CSS3 打造的响应式静态页面，也就是你现在看到的这个。</p>
-            <a href="#">查看代码 →</a>
-        </div>
-    </section>
+    <p>
+        Email: hcwu@smail.nju.edu.cn <br>
+        <a href="https://github.com/flowermouse">GitHub</a> 
+        <!-- | <a href="#">CV (PDF)</a> -->
+    </p>
+</div>
 
-    <section id="contact">
-        <h2>联系我</h2>
-        <p>如果你有任何有趣的想法或合作意向，欢迎通过邮件联系我：</p>
-        <p><b>Email:</b> your-email@example.com</p>
-    </section>
+</div>
 
-    <footer class="social-links">
-        <a href="https://github.com/你的用户名">GitHub</a>
-        <a href="#">知乎 / 博客</a>
-        <a href="#">LinkedIn</a>
-    </footer>
+<!-- ================= ABOUT ================= -->
+
+<div class="section">
+<h2>About</h2>
+
+<p>
+I am an undergraduate student interested in machine learning,
+large language models, and efficient inference algorithms.
+My research focuses on <b>LLM alignment</b>,
+<b>online learning</b>, and <b>efficient decoding</b>.
+</p>
+
+</div>
+
+<!-- ================= NEWS ================= -->
+
+<div class="section">
+<h2>Biography</h2>
+
+<div class="news-item">[2023.9 - Now] Undergraduate student in Artificial Intelligence at <a href="https://www.nju.edu.cn/">Nanjing University</a>.</div>
+
+</div>
+
+<!-- ================= RESEARCH ================= -->
+
+<div class="section">
+<h2>Research Interests</h2>
+
+<ul>
+<li>Large Language Models</li>
+<li>Online Learning & Optimization</li>
+<li>Speculative Decoding</li>
+<li>Efficient Inference</li>
+</ul>
+
+</div>
+
+<!-- ================= PUBLICATIONS ================= -->
+
+<div class="section">
+<h2>Publications</h2>
+
+<div class="pub">
+<span class="pub-title">
+Title of Your Paper
+</span><br>
+<b>Your Name</b>, Coauthor Name<br>
+Conference / arXiv, 2026<br>
+<a href="#">[paper]</a>
+<a href="#">[code]</a>
+</div>
+
+<div class="pub">
+<span class="pub-title">
+Another Research Work
+</span><br>
+<b>Your Name</b><br>
+arXiv preprint, 2025<br>
+<a href="#">[paper]</a>
+</div>
+
+</div>
+
+<!-- ================= PROJECTS ================= -->
+
+<div class="section">
+<h2>Projects</h2>
+
+<ul>
+<li>
+<b>Phonetic DialectGEN TTS</b> —
+Phonetic DialectGen is a deep learning-based text-to-speech (TTS) project that combines phonetic knowledge (IPA phonetic symbols) to achieve universal speech generation for multiple languages and regional dialects. The project currently supports Mandarin Chinese, Cantonese, and Sichuan dialect, and can be extended to other languages and dialects.
+<a href="https://github.com/yyloong/phonetic_dialectgen">GitHub</a>
+</li>
+
+<li>
+<b>MS Agent Workflow</b> —
+A multi-agent automated workflow based on ModelScope Agent that supports multi-agent collaboration to complete complex tasks.
+<a href="https://github.com/yyloong/AutoCoding">GitHub</a>
+</li>
+</ul>
+
+</div>
+
+<!-- ================= CONTACT ================= -->
+
+<div class="section">
+<h2>Contact</h2>
+<ul>
+<li>
+    Email: hcwu@smail.nju.edu.cn
+</li>
+</ul>
+
+</div>
+
+<div class="footer">
+Last updated: March 2026
 </div>
 
 </body>
