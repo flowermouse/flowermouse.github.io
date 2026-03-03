@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <style>
+        /* 基础样式定义 */
+        :root {
+            --primary-color: #2563eb;
+            --text-color: #1f2937;
+            --bg-color: #f9fafb;
+        }
+
+        body {
+            font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* 顶部个人信息 */
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-color: #ddd;
+            margin-bottom: 20px;
+            /* 如果你有头像，把下面一行换成你的图片链接 */
+            /* content: url('https://via.placeholder.com/120'); */
+            display: inline-block;
+            border: 4px solid white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h1 { margin: 10px 0; color: #111827; }
+        .tagline { color: #6b7280; font-size: 1.1em; }
+
+        /* 区块样式 */
+        section {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            border-left: 4px solid var(--primary-color);
+            padding-left: 15px;
+            margin-top: 0;
+            font-size: 1.4em;
+        }
+
+        /* 技能标签 */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background: #eff6ff;
+            color: var(--primary-color);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 500;
+        }
+
+        /* 项目列表 */
+        .project-item {
+            margin-bottom: 15px;
+        }
+
+        .project-item a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* 联系方式 */
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .social-links a {
+            color: #4b5563;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .social-links a:hover {
+            color: var(--primary-color);
+        }
+
+        /* 响应式调整 */
+        @media (max-width: 600px) {
+            .container { padding: 20px; }
+            section { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <!-- 头像占位符 -->
+        <div class="profile-pic"></div>
+        <h1>你的名字</h1>
+        <p class="tagline">探索者 / 开发者 / 终身学习者</p>
+    </header>
+
+    <section id="about">
+        <h2>关于我</h2>
+        <p>你好！我是一名热爱技术的开发者。我喜欢通过代码解决问题，并热衷于探索新技术。目前我专注于构建稳定、优美的 Web 应用。</p>
+    </section>
+
+    <section id="skills">
+        <h2>专业技能</h2>
+        <div class="skills">
+            <span class="skill-tag">HTML/CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub Pages</span>
+            <span class="skill-tag">UI设计</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>项目展示</h2>
+        <div class="project-item">
+            <h3>🚀 项目名称 A</h3>
+            <p>这是一个基于某技术开发的开源工具，解决了某某痛点，获得了 100+ Star。</p>
+            <a href="#">查看详情 →</a>
+        </div>
+        <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
+        <div class="project-item">
+            <h3>🎨 个人作品集 B</h3>
+            <p>使用 HTML5 和 CSS3 打造的响应式静态页面，也就是你现在看到的这个。</p>
+            <a href="#">查看代码 →</a>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>联系我</h2>
+        <p>如果你有任何有趣的想法或合作意向，欢迎通过邮件联系我：</p>
+        <p><b>Email:</b> your-email@example.com</p>
+    </section>
+
+    <footer class="social-links">
+        <a href="https://github.com/你的用户名">GitHub</a>
+        <a href="#">知乎 / 博客</a>
+        <a href="#">LinkedIn</a>
+    </footer>
+</div>
+
+</body>
+</html>
