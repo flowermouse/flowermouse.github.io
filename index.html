@@ -4,27 +4,42 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hao-Cong Wu | Academic Homepage</title>
+<title>Hao-Cong Wu (巫昊聪) | Academic Homepage</title>
 
 <style>
+:root {
+    --primary: #6e0f6d;   /* NJU purple */
+    --primary-dark: #560a55;
+    --text: #222;
+    --muted: #666;
+    --line: #eaeaea;
+    --bg: #ffffff;
+    --tag-bg: #f4eef4;
+}
+
 body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
                  Roboto, Helvetica, Arial, sans-serif;
-    max-width: 900px;
+    max-width: 920px;
     margin: auto;
     padding: 40px 20px;
-    line-height: 1.6;
-    color: #222;
-    background: #ffffff;
+    line-height: 1.65;
+    color: var(--text);
+    background: var(--bg);
 }
 
 h1, h2 {
-    border-bottom: 1px solid #eaeaea;
+    border-bottom: 1px solid var(--line);
     padding-bottom: 6px;
 }
 
+h2 {
+    color: var(--primary);
+    margin-top: 48px;
+}
+
 a {
-    color: #0366d6;
+    color: var(--primary);
     text-decoration: none;
 }
 
@@ -32,47 +47,213 @@ a:hover {
     text-decoration: underline;
 }
 
+b, strong {
+    color: #111;
+}
+
+/* ---------- Header ---------- */
 .header {
     display: flex;
-    align-items: center;
-    gap: 24px;
+    align-items: flex-start;
+    gap: 28px;
     flex-wrap: wrap;
 }
 
 .profile-img {
-    width: 140px;
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
     border-radius: 8px;
+    border: 2px solid var(--line);
+    flex-shrink: 0;
 }
 
 .name {
-    font-size: 32px;
-    font-weight: 600;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.name-cn {
+    font-size: 22px;
+    font-weight: 500;
+    color: var(--muted);
+    margin-left: 6px;
 }
 
 .subtitle {
-    color: #555;
+    color: var(--muted);
+    margin-top: 6px;
+    font-size: 16px;
 }
 
+.incoming {
+    margin-top: 10px;
+    color: var(--primary-dark);
+    background: var(--tag-bg);
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+.contact-line {
+    margin-top: 14px;
+    font-size: 15px;
+}
+
+.contact-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+/* ---------- Sections ---------- */
 .section {
-    margin-top: 40px;
+    margin-top: 24px;
 }
 
+ul {
+    margin: 8px 0;
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 4px;
+}
+
+/* ---------- Publications ---------- */
 .pub {
-    margin-bottom: 14px;
+    margin-bottom: 22px;
+}
+
+.pub-head {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
 }
 
 .pub-title {
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.pub-links a {
+    margin-left: 0px;
+    white-space: nowrap;
+}
+
+.pub-authors {
+    color: var(--text);
+}
+
+.pub-me {
+    font-weight: 700;
+}
+
+.pub-venue {
+    color: var(--primary);
+    font-style: italic;
     font-weight: 600;
 }
 
-.news-item {
-    margin-bottom: 6px;
+.pub-note {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 4px;
 }
 
+.pub-links a {
+    margin-right: 12px;
+}
+
+/* ---------- Publication link pills ---------- */
+.pub-head .pub-links a {
+    margin-right: 0;
+    margin-left: 6px;
+    white-space: nowrap;
+    display: inline-block;
+    padding: 1px 8px;
+    font-size: 13px;
+    color: var(--primary);
+    background: var(--tag-bg);
+    border: 1px solid #e3d4e3;
+    border-radius: 4px;
+    transition: all 0.15s ease;
+}
+
+.pub-head .pub-links a:hover {
+    text-decoration: none;
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+}
+
+/* ---------- Projects ---------- */
+.project {
+    margin-bottom: 18px;
+}
+
+.project-head {
+    font-weight: 700;
+}
+
+.project-tag {
+    display: inline-block;
+    background: var(--tag-bg);
+    color: var(--primary-dark);
+    font-size: 12px;
+    padding: 1px 8px;
+    border-radius: 10px;
+    margin-left: 6px;
+    vertical-align: middle;
+}
+
+/* ---------- Education ---------- */
+.edu-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 16px;
+}
+
+.edu-date {
+    color: var(--muted);
+    font-weight: 600;
+    min-width: 110px;
+}
+
+/* ---------- Skills ---------- */
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.skill-tag {
+    background: #f5f5f5;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 14px;
+}
+
+/* ---------- Footer ---------- */
 .footer {
     margin-top: 60px;
     font-size: 14px;
-    color: #777;
+    color: #999;
+    border-top: 1px solid var(--line);
+    padding-top: 14px;
+}
+
+@media (max-width: 600px) {
+    .header { flex-direction: column; align-items: center; text-align: center; }
+    .profile-img { width: 130px; height: 170px; }
+    .contact-line a { display: inline-block; margin: 4px 6px; }
 }
 </style>
 
@@ -85,32 +266,34 @@ a:hover {
 <div class="header">
     <img src="assets/profile.jpg" class="profile-img" alt="profile photo">
 
-<div>
-    <div class="name">Hao-Cong Wu</div>
-    <div class="subtitle">
-        Undergraduate Student in Artificial Intelligence<br>
-        Nanjing University
+    <div style="flex:1; min-width: 260px;">
+        <div class="name">Hao-Cong Wu<span class="name-cn">巫昊聪</span></div>
+        <div class="subtitle">
+            Undergraduate Student, School of Artificial Intelligence<br>
+            <a href="https://www.nju.edu.cn/">Nanjing University</a>
+        </div>
+        <div class="incoming">
+            🎓 Incoming graduate student at <a href="https://lamda.nju.edu.cn/">LAMDA Lab</a>, advised by Prof. <a href="https://www.lamda.nju.edu.cn/zhaop/">Peng Zhao</a>
+        </div>
+        <div class="contact-line contact-row">
+            <span>📧 <a href="mailto:hcwu@smail.nju.edu.cn">hcwu@smail.nju.edu.cn</a></span>
+            <span>💻 <a href="https://github.com/flowermouse">GitHub</a></span>
+        </div>
     </div>
-
-    <p>
-        Email: hcwu@smail.nju.edu.cn <br>
-        <a href="https://github.com/flowermouse">GitHub</a> 
-        <!-- | <a href="#">CV (PDF)</a> -->
-    </p>
-</div>
-
 </div>
 
 <!-- ================= ABOUT ================= -->
 
 <div class="section">
-<h2>About</h2>
+<h2>About Me</h2>
 
 <p>
-I am an undergraduate student interested in machine learning,
-large language models, and efficient inference algorithms.
-My research focuses on <b>efficient decoding</b>,
-<b>online learning</b>, and <b>LLM alignment</b>.
+I am an undergraduate student in the <a href="https://ai.nju.edu.cn/">School of Artificial Intelligence</a> at
+Nanjing University, expected to join the <a href="https://lamda.nju.edu.cn/">LAMDA Lab</a> as a graduate student
+under the supervision of Prof. <a href="https://www.lamda.nju.edu.cn/zhaop/">Peng Zhao</a>.
+My research centers on <b>efficient inference for large language models</b>, with a particular focus on
+<b>speculative decoding</b>, <b>online learning</b>, and <b>diffusion language models</b>.
+I am also broadly interested in LLM post-training and scalable inference systems.
 </p>
 
 </div>
@@ -118,9 +301,11 @@ My research focuses on <b>efficient decoding</b>,
 <!-- ================= NEWS ================= -->
 
 <div class="section">
-<h2>Biography</h2>
-
-<div class="news-item">[2023.9 - Now] Undergraduate student in Artificial Intelligence at <a href="https://www.nju.edu.cn/">Nanjing University</a>.</div>
+<h2>Highlights</h2>
+<ul>
+    <li><b>[2026]</b> One paper accepted to <b>ICML 2026</b> 🎉</li>
+    <li><b>[2026]</b> Contributed a pull request to <a href="https://github.com/sgl-project/sglang">SGLang</a> for diffusion LLM support.</li>
+</ul>
 
 </div>
 
@@ -128,12 +313,11 @@ My research focuses on <b>efficient decoding</b>,
 
 <div class="section">
 <h2>Research Interests</h2>
-
 <ul>
-<li>Large Language Models</li>
-<li>Online Learning & Optimization</li>
-<li>Speculative Decoding</li>
-<li>Efficient Inference</li>
+    <li><b>LLM Efficiency</b> — accelerating autoregressive inference via parallel and speculative decoding.</li>
+    <li><b>Speculative Decoding</b> — evolving draft models with online learning and on-policy distillation.</li>
+    <li><b>Diffusion Language Models</b> — discrete masked / bidirectional diffusion LLMs as efficient drafters.</li>
+    <li><b>Online Learning &amp; LLM Post-Training</b> — adapting models on-the-fly during inference.</li>
 </ul>
 
 </div>
@@ -144,17 +328,42 @@ My research focuses on <b>efficient decoding</b>,
 <h2>Publications</h2>
 
 <div class="pub">
+<div class="pub-head">
 <span class="pub-title">
 When Drafts Evolve: Speculative Decoding Meets Online Learning
 </span>
-<br>
-Yu-Yang Qian, <b>Hao-Cong Wu</b>, Yichao Fu, Hao Zhang, Peng Zhao
-<br>
-arXiv, 2026
-<br>
-<a href="#">[paper]</a>
-<a href="#">[code]</a>
+<span class="pub-links">
+    <a href="https://arxiv.org/pdf/2603.12617">Paper</a>
+    <a href="https://github.com/ZinYY/OnlineSPEC">Code</a>
+</span>
 </div>
+<span class="pub-authors">
+Yu-Yang Qian, <span class="pub-me">Hao-Cong Wu</span>, Yichao Fu, Hao Zhang, Peng Zhao
+</span>
+<br>
+<span class="pub-venue">ICML 2026</span> — Proceedings of the 43rd International Conference on Machine Learning.
+<div class="pub-note">
+Applies online learning to speculative decoding, continuously updating the draft model during inference
+to improve efficiency. The proposed OnlineSPEC achieves up to 24% speedup over state-of-the-art.
+</div>
+</div>
+
+<div class="pub">
+<span class="pub-title">
+Online-DFlash: Speculative Decoding with Adaptive Diffusion Drafter
+</span>
+<br>
+<span class="pub-authors">
+Yu-Yang Qian*, <span class="pub-me">Hao-Cong Wu*</span>, Chen Chen, Peng Zhao, Zhi-Hua Zhou
+&nbsp;<span style="color:var(--muted);font-size:13px;">(*Equal contribution)</span>
+</span>
+<br>
+<span class="pub-venue">arXiv preprint</span> (upcoming) — in collaboration with the Huawei–NJU Joint Lab.
+<div class="pub-note">
+A patent has been filed; the system is expected to be deployed in Huawei products.
+</div>
+</div>
+
 </div>
 
 <!-- ================= PROJECTS ================= -->
@@ -162,19 +371,74 @@ arXiv, 2026
 <div class="section">
 <h2>Projects</h2>
 
+<div class="project">
+<div class="project-head">
+Improvement &amp; Deployment of dFlash <span class="project-tag">Huawei Collaboration</span>
+</div>
 <ul>
-<li>
-<b>Phonetic DialectGEN TTS</b> —
-Phonetic DialectGen is a deep learning-based text-to-speech (TTS) project that combines phonetic knowledge (IPA phonetic symbols) to achieve universal speech generation for multiple languages and regional dialects. The project currently supports Mandarin Chinese, Cantonese, and Sichuan dialect, and can be extended to other languages and dialects.
-<a href="https://github.com/yyloong/phonetic_dialectgen">GitHub</a>
-</li>
-
-<li>
-<b>MS Agent Workflow</b> —
-A multi-agent automated workflow based on ModelScope Agent that supports multi-agent collaboration to complete complex tasks.
-<a href="https://github.com/yyloong/AutoCoding">GitHub</a>
-</li>
+    <li><b>dFlash</b> uses a diffusion language model as the draft model in speculative decoding to accelerate autoregressive LLM inference.</li>
+    <li>Implemented an asynchronous inference/training system based on <b>on-policy distillation (OPD)</b>, supporting continuous draft-model updates during inference.</li>
+    <li>Designed an adaptive mechanism that dynamically adjusts the verification length to further improve efficiency under high-concurrency scenarios.</li>
 </ul>
+</div>
+
+<div class="project">
+<div class="project-head">
+SGLang &times; Diffusion LLM <span class="project-tag">Open Source · PR #20615</span>
+</div>
+<ul>
+    <li>Submitted a <a href="https://github.com/sgl-project/sglang/pull/20615">pull request</a> to <a href="https://github.com/sgl-project/sglang">SGLang</a> (28k+ ⭐ LLM inference engine) integrating the <b>d3LLM</b> model (<a href="https://arxiv.org/abs/2601.07568">arXiv:2601.07568</a>) and implementing its inference interface.</li>
+    <li>d3LLM is a discrete masked diffusion language model with bidirectional attention, achieving <b>5× inference speedup</b> over autoregressive models.</li>
+</ul>
+</div>
+
+<div class="project">
+<div class="project-head">
+Parallel Decoding: A Survey <span class="project-tag">Survey</span>
+</div>
+<ul>
+    <li>Contributed to the survey <i>“Parallel Decoding: A Survey,”</i> summarizing recent parallel decoding methods for LLM inference, including speculative decoding, multi-token prediction (MTP), and diffusion LLMs.</li>
+    <li>Core contributor of the curated repository <a href="https://github.com/ZinYY/Awesome-Parallel-Decoding-Dev">Awesome-Parallel-Decoding</a>.</li>
+</ul>
+</div>
+
+</div>
+
+<!-- ================= EDUCATION ================= -->
+
+<div class="section">
+<h2>Education</h2>
+
+<div class="edu-row">
+    <span class="edu-date">2023.09 – Present</span>
+    <span><b>Nanjing University</b> — B.Eng. in Artificial Intelligence, School of Artificial Intelligence</span>
+</div>
+<div style="margin-left:126px; color:var(--muted); font-size:14px;">
+    Ranked Top 20% · Admitted to LAMDA Lab (Prof. Peng Zhao) as an incoming graduate student.
+</div>
+
+</div>
+
+<!-- ================= SKILLS ================= -->
+
+<div class="section">
+<h2>Skills</h2>
+<ul>
+    <li><b>Programming:</b> Python, PyTorch — deep learning development.</li>
+    <li><b>Systems:</b> Linux server &amp; SSH-based development; LLM inference engines.</li>
+    <li><b>Algorithms:</b> Reproduced speculative decoding methods including <b>EAGLE</b>, <b>DFlash</b>, and <b>JetSpec</b>.</li>
+    <li><b>Tools:</b> Cluade Code, Cursor, GitHub Copilot.</li>
+</ul>
+<div class="skill-tags">
+    <span class="skill-tag">Python</span>
+    <span class="skill-tag">PyTorch</span>
+    <span class="skill-tag">Linux</span>
+    <span class="skill-tag">Speculative Decoding</span>
+    <span class="skill-tag">Diffusion LLM</span>
+    <span class="skill-tag">Online Learning</span>
+    <span class="skill-tag">SGLang</span>
+    <span class="skill-tag">LLM Inference</span>
+</div>
 
 </div>
 
@@ -183,15 +447,14 @@ A multi-agent automated workflow based on ModelScope Agent that supports multi-a
 <div class="section">
 <h2>Contact</h2>
 <ul>
-<li>
-    Email: hcwu@smail.nju.edu.cn
-</li>
+    <li>📧 Email: <a href="mailto:hcwu@smail.nju.edu.cn">hcwu@smail.nju.edu.cn</a></li>
+    <li>💻 GitHub: <a href="https://github.com/flowermouse">github.com/flowermouse</a></li>
+    <li>🌐 Homepage: <a href="https://flowermouse.github.io/">flowermouse.github.io</a></li>
 </ul>
-
 </div>
 
 <div class="footer">
-Last updated: March 2026
+Last updated: June 2026 · © Hao-Cong Wu
 </div>
 
 </body>
