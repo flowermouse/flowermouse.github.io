@@ -348,22 +348,6 @@ to improve efficiency. The proposed OnlineSPEC achieves up to 24% speedup over s
 </div>
 </div>
 
-<div class="pub">
-<span class="pub-title">
-Online-DFlash: Speculative Decoding with Adaptive Diffusion Drafter
-</span>
-<br>
-<span class="pub-authors">
-Yu-Yang Qian*, <span class="pub-me">Hao-Cong Wu*</span>, Chen Chen, Peng Zhao, Zhi-Hua Zhou
-&nbsp;<span style="color:var(--muted);font-size:13px;">(*Equal contribution)</span>
-</span>
-<br>
-<span class="pub-venue">arXiv preprint</span> (upcoming) — in collaboration with the Huawei–NJU Joint Lab.
-<div class="pub-note">
-A patent has been filed; the system is expected to be deployed in Huawei products.
-</div>
-</div>
-
 </div>
 
 <!-- ================= PROJECTS ================= -->
@@ -373,12 +357,12 @@ A patent has been filed; the system is expected to be deployed in Huawei product
 
 <div class="project">
 <div class="project-head">
-Improvement &amp; Deployment of dFlash <span class="project-tag">Huawei Collaboration</span>
+Agentic Inference Acceleration via Online Learning <span class="project-tag">Huawei Collaboration · Apr–Aug 2026</span>
 </div>
 <ul>
-    <li><b>dFlash</b> uses a diffusion language model as the draft model in speculative decoding to accelerate autoregressive LLM inference.</li>
-    <li>Implemented an asynchronous inference/training system based on <b>on-policy distillation (OPD)</b>, supporting continuous draft-model updates during inference.</li>
-    <li>Designed an adaptive mechanism that dynamically adjusts the verification length to further improve efficiency under high-concurrency scenarios.</li>
+    <li>Deeply involved in a joint project between the <b>Nanjing University–Huawei Joint Lab</b>, applying the Online-DFlash technique from our research to Huawei's Agent inference acceleration scenario.</li>
+    <li>Implemented vertical-domain <b>on-policy distillation (OPD) fine-tuning</b> with deployment-time draft-model updates, and dynamically adjusted the verification length under <b>high-concurrency</b> scenarios to boost throughput.</li>
+    <li>A patent has been filed; the technique is expected to land in Huawei's next-generation <b>Xiaoyi</b> on-device Agent product.</li>
 </ul>
 </div>
 
@@ -387,17 +371,18 @@ Improvement &amp; Deployment of dFlash <span class="project-tag">Huawei Collabor
 SGLang &times; Diffusion LLM <span class="project-tag">Open Source · PR #20615</span>
 </div>
 <ul>
-    <li>Submitted a <a href="https://github.com/sgl-project/sglang/pull/20615">pull request</a> to <a href="https://github.com/sgl-project/sglang">SGLang</a> (28k+ ⭐ LLM inference engine) integrating the <b>d3LLM</b> model (<a href="https://arxiv.org/abs/2601.07568">arXiv:2601.07568</a>) and implementing its inference interface.</li>
-    <li>d3LLM is a discrete masked diffusion language model with bidirectional attention, achieving <b>5× inference speedup</b> over autoregressive models.</li>
+    <li><b>d3LLM</b> (<a href="https://arxiv.org/abs/2601.07568">arXiv:2601.07568</a>, <a href="https://github.com/hao-ai-lab/d3LLM">GitHub 146 ⭐</a>) is a discrete masked diffusion language model with bidirectional attention, enabling parallel-decoding acceleration.</li>
+    <li>Adapted the d3LLM model family into <a href="https://github.com/sgl-project/sglang">SGLang</a> and implemented its inference interface (<a href="https://github.com/sgl-project/sglang/pull/20615">PR #20615</a>).</li>
+    <li>Achieved <b>1300 tokens/s</b> inference speed on an NVIDIA B200, a <b>5× speedup</b> over autoregressive models.</li>
 </ul>
 </div>
 
 <div class="project">
 <div class="project-head">
-Parallel Decoding: A Survey <span class="project-tag">Survey</span>
+A Survey of Parallel Decoding for LLMs <span class="project-tag">Survey · Jun 2026 – Present</span>
 </div>
 <ul>
-    <li>Contributed to the survey <i>“Parallel Decoding: A Survey,”</i> summarizing recent parallel decoding methods for LLM inference, including speculative decoding, multi-token prediction (MTP), and diffusion LLMs.</li>
+    <li>Contributed to the survey <i>“From Tokens to Tasks: A Survey of Parallel Decoding for Large Language Models,”</i> systematically summarizing parallel decoding methods for LLM inference, including speculative decoding, multi-token prediction (MTP), and diffusion LLMs.</li>
     <li>Core contributor of the curated repository <a href="https://github.com/ZinYY/Awesome-Parallel-Decoding-Dev">Awesome-Parallel-Decoding</a>.</li>
 </ul>
 </div>
@@ -413,9 +398,6 @@ Parallel Decoding: A Survey <span class="project-tag">Survey</span>
     <span class="edu-date">2023.09 – Present</span>
     <span><b>Nanjing University</b> — B.Eng. in Artificial Intelligence, School of Artificial Intelligence</span>
 </div>
-<div style="margin-left:126px; color:var(--muted); font-size:14px;">
-    Ranked Top 20% · Admitted to LAMDA Lab (Prof. Peng Zhao) as an incoming graduate student.
-</div>
 
 </div>
 
@@ -425,9 +407,8 @@ Parallel Decoding: A Survey <span class="project-tag">Survey</span>
 <h2>Skills</h2>
 <ul>
     <li><b>Programming:</b> Python, PyTorch — deep learning development.</li>
-    <li><b>Systems:</b> Linux server &amp; SSH-based development; LLM inference engines.</li>
+    <li><b>Systems:</b> LLM inference engines, eg. SGLang, vLLM.</li>
     <li><b>Algorithms:</b> Reproduced speculative decoding methods including <b>EAGLE</b>, <b>DFlash</b>, and <b>JetSpec</b>.</li>
-    <li><b>Tools:</b> Cluade Code, Cursor, GitHub Copilot.</li>
 </ul>
 <div class="skill-tags">
     <span class="skill-tag">Python</span>
