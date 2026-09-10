@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hao-Cong Wu (巫昊聪) | Academic Homepage</title>
+<title>Hao-Cong Wu | Academic Homepage</title>
 
 <style>
 :root {
@@ -267,7 +267,7 @@ li {
     <img src="assets/profile.jpg" class="profile-img" alt="profile photo">
 
     <div style="flex:1; min-width: 260px;">
-        <div class="name">Hao-Cong Wu<span class="name-cn">巫昊聪</span></div>
+        <div class="name">Hao-Cong Wu</div>
         <div class="subtitle">
             Undergraduate Student, School of Artificial Intelligence<br>
             <a href="https://www.nju.edu.cn/">Nanjing University</a>
@@ -293,7 +293,9 @@ Nanjing University, expected to join the <a href="https://lamda.nju.edu.cn/">LAM
 under the supervision of Prof. <a href="https://www.lamda.nju.edu.cn/zhaop/">Peng Zhao</a>.
 My research centers on <b>efficient inference for large language models</b>, with a particular focus on
 <b>speculative decoding</b>, <b>online learning</b>, and <b>diffusion language models</b>.
-I am also broadly interested in LLM post-training and scalable inference systems.
+I am also broadly interested in LLM post-training and scalable inference systems. I currently work as an
+inference optimization intern at <b>StepFun</b>, focusing on efficient distributed training and deployment of
+speculative-decoding draft models.
 </p>
 
 </div>
@@ -304,7 +306,8 @@ I am also broadly interested in LLM post-training and scalable inference systems
 <h2>Highlights</h2>
 <ul>
     <li><b>[2026]</b> One paper accepted to <b>ICML 2026</b> 🎉</li>
-    <li><b>[2026]</b> Contributed a pull request to <span class="incoming">SGLang × Diffusion LLM</span></li>
+    <li><b>[2026]</b> Published <i>AdaFlash: Adaptive Speculative Decoding via On-Policy Distilled Diffusion Drafters</i> on <b>arXiv</b></li>
+    <li><b>[2026]</b> Joined <b>StepFun</b> as an LLM inference optimization intern</li>
 </ul>
 
 </div>
@@ -330,11 +333,16 @@ I am also broadly interested in LLM post-training and scalable inference systems
 <div class="pub">
 <div class="pub-head">
     <span class="pub-title">AdaFlash: Adaptive Speculative Decoding via On-Policy Distilled Diffusion Drafters</span>
-    <span class="pub-links"><a href="https://arxiv.org/abs/2607.19223">arXiv</a></span>
+    <span class="pub-links">
+        <a href="https://arxiv.org/abs/2607.19223">arXiv</a>
+        <a href="https://github.com/ZinYY/AdaFlash">Code</a>
+        <a href="https://huggingface.co/AdaFlash/Qwen3-8B-AdaFlash">Model</a>
+    </span>
 </div>
 <span class="pub-authors">
-    Yu-Yang Qian*, <span class="pub-me">Hao-Cong Wu*</span>, Chen Chen, Jiacheng Sun, Zhenhua Dong, Peng Zhao, and Zhi-Hua Zhou.
+    Yu-Yang Qian*, <span class="pub-me">Hao-Cong Wu*</span>, Chen Chen, Peng Zhao, and Zhi-Hua Zhou.
 </span>
+<div class="pub-note">Co-first authors.</div>
 </div>
 
 </div>
@@ -370,16 +378,25 @@ to improve efficiency. The proposed OnlineSPEC achieves up to 24% speedup over s
 <div class="section">
 <h2>Projects</h2>
 
-<!-- <div class="project">
+<div class="project">
 <div class="project-head">
 Agentic Inference Acceleration via Online Learning <span class="project-tag">Huawei Collaboration · Apr–Aug 2026</span>
 </div>
 <ul>
-    <li>Deeply involved in a joint project between the <b>Nanjing University–Huawei Joint Lab</b>, applying the Online-DFlash technique from our research to Huawei's Agent inference acceleration scenario.</li>
+    <li>Core student contributor to a joint project between the <b>Nanjing University–Huawei Joint Lab</b>, applying speculative-decoding research to Huawei Agent inference.</li>
     <li>Implemented vertical-domain <b>on-policy distillation (OPD) fine-tuning</b> with deployment-time draft-model updates, and dynamically adjusted the verification length under <b>high-concurrency</b> scenarios to boost throughput.</li>
-    <li>A patent has been filed; the technique is expected to land in Huawei's next-generation <b>Xiaoyi</b> on-device Agent product.</li>
+    <li>A patent application has been filed, with planned deployment in Huawei terminal Agent scenarios.</li>
 </ul>
-</div> -->
+</div>
+
+<div class="project">
+<div class="project-head">
+StepFun · LLM Inference Optimization Engineer <span class="project-tag">Internship · Jul 2026 – Present</span>
+</div>
+<ul>
+    <li>Working on inference acceleration for next-generation foundation models, including efficient distributed training and algorithmic deployment of speculative-decoding draft models.</li>
+</ul>
+</div>
 
 <div class="project">
 <div class="project-head">
@@ -424,6 +441,7 @@ A Survey of Parallel Decoding for LLMs <span class="project-tag">Survey · Jun 2
     <li><b>Programming:</b> Python, PyTorch — deep learning development.</li>
     <li><b>Systems:</b> LLM inference engines, eg. SGLang, vLLM.</li>
     <li><b>Algorithms:</b> Reproduced speculative decoding methods including <b>EAGLE</b>, <b>DFlash</b>, and <b>JetSpec</b>.</li>
+    <li><b>Development tools:</b> Claude Code, Codex, Cursor.</li>
 </ul>
 <div class="skill-tags">
     <span class="skill-tag">Python</span>
@@ -450,7 +468,7 @@ A Survey of Parallel Decoding for LLMs <span class="project-tag">Survey · Jun 2
 </div>
 
 <div class="footer">
-Last updated: July 2026 · © Hao-Cong Wu
+Last updated: September 2026 · © Hao-Cong Wu
 </div>
 
 </body>
